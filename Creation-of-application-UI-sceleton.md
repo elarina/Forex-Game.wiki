@@ -10,6 +10,6 @@ In second section we add 5 views to our application and study how to properly ar
 As a result, our application will look like this:
 
 
-#1. Creation of simplest plugin application.
+# 1. Creation of simplest plugin application.
 
-#2. Adding a set of views to the application.
+# 2. Adding a set of views to the application.
