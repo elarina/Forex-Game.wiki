@@ -13,4 +13,19 @@ As a result, our application will look like this:
 
 # 1. Creation of simplest plugin application.
 
+Eclipse for RCP and RAP Developers Version: Mars.2 Release (4.5.2) is used for writing this article.
+
+## Install Eclipse Plug-in Development Environment.
+If you use Eclipse for Java Developers or other, you need to install Eclipse Plug-in Development Environment at first.
+If you use Eclipse for RCP and RAP Developers you may skip this item.
+
+Choose Help -> Install New Software.
+In the appeared window choose site with updates: Mars - http://download.eclipse.org/releases/mars. 
+If there is no such site, then click Add and add this address manually.
+
+Find Eclipse Plug-in Development Environment in the list of available updates and choose it.
+Click Next->Next, accept the license agreement and click Finish.
+After installation restart the Eclipse.
+
+
 # 2. Adding a set of views to the application.
