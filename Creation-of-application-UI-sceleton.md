@@ -1,5 +1,5 @@
 This article will be consist of two sections:
-
+# Introdution.
    1. Creation of simplest plugin application.
    2. Adding a set of views to the application.
 
