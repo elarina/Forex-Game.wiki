@@ -1,5 +1,6 @@
-This article will be consist of two sections:
 # Introdution.
+This article will be consist of two sections:
+
    1. Creation of simplest plugin application.
    2. Adding a set of views to the application.
 
