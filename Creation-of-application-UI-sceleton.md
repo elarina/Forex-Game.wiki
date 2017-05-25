@@ -16,8 +16,7 @@ As a result, our application will look like this:
 Eclipse for RCP and RAP Developers Version: Mars.2 Release (4.5.2) is used for writing this article.
 
 ## Install Eclipse Plug-in Development Environment.
-If you use Eclipse for Java Developers or other, you need to install Eclipse Plug-in Development Environment at first.
-If you use Eclipse for RCP and RAP Developers you may skip this item.
+If you use an Eclipse IDE other than Eclipse for RCP and RAP Developers, you need to install Eclipse Plug-in Development Environment at first. Otherwise you may skip this item.
 
 Choose Help -> Install New Software.
 In the appeared window choose site with updates: Mars - http://download.eclipse.org/releases/mars. 
@@ -27,5 +26,15 @@ Find Eclipse Plug-in Development Environment in the list of available updates an
 Click Next->Next, accept the license agreement and click Finish.
 After installation restart the Eclipse.
 
+## Creating a minimal Eclipse RCP application.
+1. Choose File -> New -> Plug-in Project. New Plugin Project wizard will be opened.
+2. Enter a project name 'RCP Application' and click Next.
+3. Make sure 'Generate an Activator, a Java class that controls the plug-in's lifecycle' is checked.
+4. Check 'This plug-in will make contributions to the UI'.
+5. Make sure 'Would you like to create a rich client application' is set to Yes. Click Next.
+6. Select 'RCP 3.x application (minimal)' and click Next.
+7. Set 'Application window title' to 'RCP Application' and click Finish.
+
 
 # 2. Adding a set of views to the application.
+
